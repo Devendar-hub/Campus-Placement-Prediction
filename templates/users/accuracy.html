@@ -1,0 +1,17 @@
+{% extends 'users/userbase.html' %}
+{% block contents %}
+
+<section id="main-content">
+    <div class="content" id="dashboard">
+        <h1>Training Results</h1>
+        {% for result in results %}
+          <h2>{{ result.name }}</h2>
+          <p>Accuracy: {{ result.accuracy }}</p>
+          <img src="/static/graphs/{{ result.name }}_confusion.png" width="400">
+{% endfor %}
+<img src="/static/graphs/roc_curve.png" width="400">
+<img src="/static/graphs/learning_curve.png" width="400">
+
+    </div>
+</section>
+{% endblock %} 

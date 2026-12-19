@@ -1,0 +1,32 @@
+
+{% extends 'admins/adminbase.html' %}
+
+{% block contents %}
+
+<div class="mb-4">
+    <div class="small fw-bold text-uppercase mb-2" style="color:#9aabff">
+        ADMINISTRATION
+    </div>
+
+    <h1 class="fw-bold">Admin Dashboard</h1>
+
+    <p class="muted">
+        Welcome to Campus Placement Prediction administration panel.
+    </p>
+</div>
+
+<div class="panel p-4 mb-4">
+
+    <h4 class="fw-bold">Welcome, Administrator!</h4>
+
+    <p class="muted mb-3">
+        Manage registered students and monitor the placement prediction system.
+    </p>
+
+    <a href="{% url 'RegisterUsersView' %}" class="btn btn-brand">
+        View Registered Students
+    </a>
+
+</div>
+
+{% endblock %}

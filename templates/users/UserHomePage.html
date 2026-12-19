@@ -1,0 +1,27 @@
+
+{% extends 'users/userbase.html' %}
+{% block contents %}
+<div class="mb-4">
+<div class="small fw-bold text-uppercase mb-2" style="color:#9aabff;letter-spacing:1.5px">STUDENT WORKSPACE</div>
+<h1 class="fw-bold">Welcome, {{ request.session.loggeduser|default:'Student' }} 👋</h1>
+<p class="muted">Your campus placement intelligence workspace.</p>
+</div>
+<div class="row g-3">
+<div class="col-lg-8">
+<div class="panel p-4 p-lg-5 h-100" style="background:radial-gradient(circle at 90% 10%,#33477f,transparent 45%),linear-gradient(130deg,#172746,#111a2e)">
+<span class="badge rounded-pill mb-3" style="background:#344a85;color:#e5ebff">AI-POWERED ASSESSMENT</span>
+<h2 class="fw-bold">Understand your placement readiness.</h2>
+<p class="muted">Use your academic details to generate a placement estimate from the trained machine-learning model.</p>
+<a class="btn btn-brand mt-2" href="{% url 'prediction' %}">Start Prediction →</a>
+</div>
+</div>
+<div class="col-lg-4">
+<div class="panel p-4 h-100">
+<h5 class="fw-bold mb-3">Quick Links</h5>
+<a class="d-block py-3 border-bottom" style="border-color:#263653!important" href="{% url 'ViewDataset' %}">View Placement Dataset →</a>
+<a class="d-block py-3 border-bottom" style="border-color:#263653!important" href="{% url 'training' %}">Train & Compare Models →</a>
+<a class="d-block py-3" href="{% url 'prediction' %}">Placement Prediction →</a>
+</div>
+</div>
+</div>
+{% endblock %}
